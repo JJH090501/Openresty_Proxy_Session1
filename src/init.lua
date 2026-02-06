@@ -4,7 +4,7 @@
 local _G.core = {} -- Create a global core table
 
 -- Loading Libraries
-_G.corecjson = require("cjson.safe") -- JSON library
+_G.core.cjson = require("cjson.safe") -- JSON library
 _G.core.jwt = require("resty.jwt") -- JWT library
 _G.core.http = require("resty.http") -- HTTP library
 _G.core.redis = require("resty.redis") -- Redis library, but not using in this proj
